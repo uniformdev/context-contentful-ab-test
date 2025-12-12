@@ -21,7 +21,7 @@
     "contentful": "^10.2.0",
     "contentful-typescript-codegen": "^3.4.0",
     "dotenv": "^16.0.3",
-    "next": "13.4.2",
+    "next": "14.2.35",
     "react": "18.2.0",
     "react-bootstrap": "^2.7.4",
     "react-dom": "18.2.0",
